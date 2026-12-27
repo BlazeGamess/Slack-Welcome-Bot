@@ -11,7 +11,7 @@ const app = new App({
 (async () => {
     app.event('member_joined_channel', async ({ event, say }) => {
         if (event.channel === process.env.CHANNEL_ID) {
-        await say(`Everyone welcome <@${event.user}> to the ego! join <#C0CUD3BJVA76> to automatically join some channels I own! *COME HERE <@U0CHHD6UW6N>!* :yay-boykisser:`);
+        await say(`Everyone welcome <@${event.user}> to the ego! join <#C0CUD3BJVA7> to automatically join some channels I own! *COME HERE <@U0CHHD6UW6N>!* :yay-boykisser:`);
         }
     });
     await app.start(process.env.PORT || 3000);
