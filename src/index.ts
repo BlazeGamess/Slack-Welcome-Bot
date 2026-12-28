@@ -14,6 +14,13 @@ const app = new App({
         await say(`*Everyone welcome* <@${event.user}> *to the ego!* :yayayayayay:\nJoin <#C0CUD3BJVA7> to automatically join some of the channels I own!\n_COME HERE_ <@U0CHHD6UW6N>_!_ :yay-boykisser:`);
         }
     });
+
+       app.event('member_left_channel', async ({ event, say }) => {
+        if (event.channel === process.env.CHANNEL_ID) {
+        await say(`*Everyone farewell* <@${event.user}> *from the ego!* :oh-no-2:\n_Come back :beg:, <@U0CHHD6UW6N> misses you!_`);
+        }
+    });
+
     app.message(/(?:luv|love|Luv|Love|Andrew|andrew) (?:Andrew|andrew|luv|love|Love|Luv)/i, async ({ message, say }) => {
         if (
         message.subtype === undefined ||
@@ -32,11 +39,11 @@ const app = new App({
         await say(`_Pinging me does nothing_ <@${message.user}> :loll:`);
     } });
 
-app.command('/andrew', async ({ command, ack, respond }) => {
-  await ack();
+    app.command('/andrew', async ({ command, ack, respond }) => {
+        await ack();
+        await respond(`Hello! I'm Andrew (<@U0CHHD6UW6N>)!\nYou can DM me for literally anything :yay:\n(ps: you should join <#C0CJG2T9PQD> and <#C0CUD3BJVA7> :hehe:)`);
+    });
 
-  await respond(`Hello! I'm Andrew (<@U0CHHD6UW6N>)!\nYou can DM me for literally anything :yay:\n(ps: you should join <#C0CJG2T9PQD> and <#C0CUD3BJVA7> :hehe:)`);
-});
     await app.start(process.env.PORT || 3000);
 
     app.logger.info('Your Slack bot is running!');
