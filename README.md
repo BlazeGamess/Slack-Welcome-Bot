@@ -5,7 +5,7 @@ You can find my channel here: https://hackclub.enterprise.slack.com/archives/C0C
 ## Features that currently work:
 - Welcomes people to the channel with some context.
 - Tells you about itself when pinged.
-- Responds to messages containing many versions of "love Andrew" with a love note back!
+- Responds to messages containing a version of "love Andrew" with a love note back!
 ### Features that do not work:
 - Farewells people from the channel.
 - /andrew command that tells you about me!
