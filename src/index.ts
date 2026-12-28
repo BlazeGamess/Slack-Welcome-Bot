@@ -36,7 +36,7 @@ const app = new App({
         message.subtype === 'bot_message' ||
         message.subtype === 'file_share'
         ) {
-        await say(`_Pinging me does nothing_ <@${message.user}> :loll:`);
+        await say(`*Hello <@${message.user}>!* I am <https://hackclub.slack.com/team/U0CHHD6UW6N>'s bot for <#C0CUD3BJVA7>! I can welcome users to the channel and more!`);
     } });
 
     app.command('/andrew', async ({ command, ack, respond }) => {
